@@ -33,11 +33,9 @@ public class Arun {
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=java,c,python,git,github,linux&perline=6&theme=dark" alt="Tech stack" />
+<img src="https://skillicons.dev/icons?i=java,c,python,github&perline=6&theme=dark" alt="Tech stack" />
 
 </div>
-
-*(Remove any icon you haven't used yet, and add new ones as you learn them.)*
 
 ---
 
