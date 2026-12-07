@@ -33,7 +33,25 @@ public class Arun {
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=java,c,python,github&perline=6&theme=dark" alt="Tech stack" />
+**Languages**
+
+<img src="https://skillicons.dev/icons?i=java,c,python&perline=6&theme=dark" alt="Languages" />
+
+**Frameworks**
+
+<img src="https://skillicons.dev/icons?i=spring&perline=6&theme=dark" alt="Frameworks" />
+
+**Tools & Technologies**
+
+<img src="https://skillicons.dev/icons?i=vscode,idea,pycharm,git,github,mysql,maven,postman&perline=8&theme=dark" alt="Tools and technologies" />
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/MySQL_Workbench-00758F?style=for-the-badge&logo=mysql&logoColor=white&labelColor=0d1117" alt="MySQL Workbench" />
+
+**Testing**
+
+<img src="https://img.shields.io/badge/JUnit_5-25A162?style=for-the-badge&logo=junit5&logoColor=white&labelColor=0d1117" alt="JUnit 5" /> <img src="https://img.shields.io/badge/Mockito-78A641?style=for-the-badge&labelColor=0d1117" alt="Mockito" />
 
 </div>
 
@@ -93,11 +111,6 @@ Menu-driven converter for length, weight, temperature, time, storage and speed.
 ## 📊 GitHub Stats
 
 <div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=Arunfr08&show_icons=true&hide_border=true&bg_color=0d1117&title_color=7DF9FF&icon_color=7B5CFF&text_color=c9d1d9" height="170" alt="GitHub stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Arunfr08&layout=compact&hide_border=true&bg_color=0d1117&title_color=7DF9FF&text_color=c9d1d9" height="170" alt="Top languages" />
-
-<br/>
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=Arunfr08&theme=dark&hide_border=true&background=0d1117&ring=7B5CFF&fire=00FFA3&currStreakLabel=7DF9FF" alt="Streak" />
 
